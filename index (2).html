@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Alwi Andika</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        primary: '#0f766e', // Teal elegan
+                        secondary: '#f59e0b', // Amber hangat
+                        dark: '#0f172a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-teal-600 selection:text-white">
+
+    <!-- Navigasi -->
+    <nav class="fixed top-0 inset-x-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200/70 transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#beranda" class="font-serif text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+                Alwi<span class="text-teal-600">.</span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+                <a href="#beranda" class="hover:text-teal-600 transition-colors">Beranda</a>
+                <a href="#riwayat-hidup" class="hover:text-teal-600 transition-colors">Riwayat Hidup</a>
+                <a href="#pendidikan" class="hover:text-teal-600 transition-colors">Pendidikan</a>
+                <a href="#minat-favorit" class="hover:text-teal-600 transition-colors">Hobi &amp; Favorit</a>
+            </div>
+
+            <a href="#kontak" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-600 text-white text-sm font-medium hover:bg-teal-700 transition-all shadow-sm">
+                <span>Sapa Saya</span>
+                <i data-lucide="send" class="w-3.5 h-3.5"></i>
+            </a>
+
+            <!-- Tombol Menu Mobile -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Buka Menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 shadow-lg">
+            <a href="#beranda" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-teal-50 hover:text-teal-600">Beranda</a>
+            <a href="#riwayat-hidup" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-teal-50 hover:text-teal-600">Riwayat Hidup</a>
+            <a href="#pendidikan" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-teal-50 hover:text-teal-600">Pendidikan</a>
+            <a href="#minat-favorit" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-teal-50 hover:text-teal-600">Hobi &amp; Favorit</a>
+            <a href="#kontak" class="block px-3 py-2 rounded-lg text-base font-medium text-teal-600 bg-teal-50">Kontak &amp; Alamat</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative pt-28 pb-20 sm:pt-36 sm:pb-28 overflow-hidden">
+        <!-- Dekorasi Latar -->
+        <div class="absolute inset-0 -z-10 overflow-hidden">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-teal-100/60 blur-3xl"></div>
+            <div class="absolute top-1/2 -left-24 w-80 h-80 rounded-full bg-amber-100/60 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-50 border border-teal-200/80 text-teal-700 text-xs sm:text-sm font-medium mb-6">
+                <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
+                Mahasiswa Sastra Indonesia • Universitas Negeri Medan
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold text-slate-900 tracking-tight mb-6 leading-tight">
+                Halo, Saya <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-emerald-600">Alwi Andika</span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-600 leading-relaxed mb-10">
+                Pemuda asal Medan berusia 17 tahun yang mencintai keindahan kata dalam Sastra Indonesia, gemar menuangkan imajinasi lewat gambar, dan aktif di lapangan bulu tangkis.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#riwayat-hidup" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-slate-900 text-white font-medium hover:bg-slate-800 transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2">
+                    <span>Lihat Riwayat Hidup</span>
+                    <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                </a>
+                <a href="#minat-favorit" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-white text-slate-700 border border-slate-200 font-medium hover:border-teal-600 hover:text-teal-600 transition-all flex items-center justify-center gap-2">
+                    <span>Kenali Minat Saya</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Riwayat Hidup (Dengan Foto Profil) -->
+    <section id="riwayat-hidup" class="py-16 sm:py-24 bg-white border-y border-slate-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-teal-600 font-semibold text-sm uppercase tracking-wider">Profil Pribadi</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Riwayat Hidup</h2>
+                <p class="text-slate-500 mt-3 text-sm sm:text-base">Informasi biodata lengkap dan perjalanan singkat kehidupan saya di Kota Medan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Kolom Foto Profil -->
+                <div class="lg:col-span-5 flex flex-col items-center">
+                    <div class="relative group w-full max-w-sm">
+                        <!-- Bingkai Aksen -->
+                        <div class="absolute -inset-2 bg-gradient-to-tr from-teal-500 to-amber-400 rounded-3xl opacity-25 group-hover:opacity-40 blur transition duration-300"></div>
+                        
+                        <div class="relative bg-slate-100 rounded-3xl overflow-hidden shadow-xl border-4 border-white aspect-[4/5]">
+                            <!-- Gambar Foto Profil (Bisa diganti pengguna) -->
+                            <img id="profile-photo" src="data:image/jpeg;base64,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" onerror="this.src='https://placehold.co/600x750/0f766e/ffffff?text=Alwi+Andika'" alt="Foto Alwi Andika" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105">
+                            
+                            <!-- Badge Nama di atas foto -->
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-900/90 via-slate-900/50 to-transparent p-6 text-white">
+                                <p class="font-serif text-xl font-bold">Alwi Andika</p>
+                                <p class="text-xs text-teal-300 font-medium mt-0.5">Medan, 26 Desember 2008</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tombol Interaktif Ganti Foto Lokal -->
+                    <div class="mt-5 text-center">
+                        <label for="upload-photo" class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 hover:bg-teal-50 text-slate-700 hover:text-teal-700 border border-slate-200 text-xs font-medium transition-colors">
+                            <i data-lucide="camera" class="w-4 h-4 text-teal-600"></i>
+                            <span>Ganti dengan Foto Asli Anda</span>
+                        </label>
+                        <input type="file" id="upload-photo" accept="image/*" class="hidden">
+                        <p class="text-[11px] text-slate-400 mt-1.5">Klik tombol di atas untuk menampilkan foto pribadi Anda secara langsung.</p>
+                    </div>
+                </div>
+
+                <!-- Kolom Detail Biodata -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-sm">
+                        <h3 class="font-serif text-2xl font-bold text-slate-900 mb-3">Tentang Saya</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base mb-6">
+                            Perkenalkan, nama lengkap saya <strong>Alwi Andika</strong>. Saya lahir di Kota Medan pada tanggal 26 Desember 2008, dan saat ini berusia 17 tahun. Di dalam keluarga, saya merupakan anak pertama dari dua bersaudara. Saat ini saya berdomisili di Medan dan tengah menempuh pendidikan tinggi di Universitas Negeri Medan pada Program Studi Sastra Indonesia.
+                        </p>
+
+                        <!-- Grid Informasi Pribadi -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- Item 1 -->
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-100 shadow-sm">
+                                <div class="p-2.5 rounded-xl bg-teal-50 text-teal-600 shrink-0">
+                                    <i data-lucide="user" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400 font-medium">Nama Lengkap</p>
+                                    <p class="text-sm font-semibold text-slate-800 mt-0.5">Alwi Andika</p>
+                                </div>
+                            </div>
+
+                            <!-- Item 2 -->
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-100 shadow-sm">
+                                <div class="p-2.5 rounded-xl bg-amber-50 text-amber-600 shrink-0">
+                                    <i data-lucide="calendar" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400 font-medium">Tempat, Tanggal Lahir</p>
+                                    <p class="text-sm font-semibold text-slate-800 mt-0.5">Medan, 26 Desember 2008</p>
+                                </div>
+                            </div>
+
+                            <!-- Item 3 -->
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-100 shadow-sm">
+                                <div class="p-2.5 rounded-xl bg-emerald-50 text-emerald-600 shrink-0">
+                                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400 font-medium">Usia Saat Ini</p>
+                                    <p class="text-sm font-semibold text-slate-800 mt-0.5">17 Tahun</p>
+                                </div>
+                            </div>
+
+                            <!-- Item 4 -->
+                            <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-100 shadow-sm">
+                                <div class="p-2.5 rounded-xl bg-indigo-50 text-indigo-600 shrink-0">
+                                    <i data-lucide="users" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400 font-medium">Status Keluarga</p>
+                                    <p class="text-sm font-semibold text-slate-800 mt-0.5">Anak ke-1 dari 2 bersaudara</p>
+                                </div>
+                            </div>
+
+                            <!-- Item 5 (Full width di sm) -->
+                            <div class="sm:col-span-2 flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-slate-100 shadow-sm">
+                                <div class="p-2.5 rounded-xl bg-rose-50 text-rose-600 shrink-0">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-400 font-medium">Alamat Tempat Tinggal</p>
+                                    <p class="text-sm font-semibold text-slate-800 mt-0.5">Jalan Karya Tani Gg. Subur, Medan</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Riwayat Pendidikan -->
+    <section id="pendidikan" class="py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-teal-600 font-semibold text-sm uppercase tracking-wider">Akademik</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Riwayat Pendidikan</h2>
+                <p class="text-slate-500 mt-3 text-sm sm:text-base">Perjalanan pendidikan formal yang membentuk wawasan dan kecintaan saya pada literasi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+                <!-- Kartu Kuliah (Sekarang) -->
+                <div class="relative bg-white rounded-3xl p-7 sm:p-8 border-2 border-teal-500/30 shadow-lg hover:shadow-xl transition-all">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-teal-600 text-white flex items-center justify-center shadow-md">
+                            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                        </div>
+                        <span class="px-3.5 py-1 rounded-full bg-teal-50 text-teal-700 text-xs font-semibold border border-teal-200">
+                            Sedang Menempuh
+                        </span>
+                    </div>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-900">Universitas Negeri Medan</h3>
+                    <p class="text-teal-600 font-semibold text-sm mt-1">Program Studi Sastra Indonesia</p>
+                    <p class="text-slate-600 text-sm leading-relaxed mt-4">
+                        Mendalami kesusastraan, linguistik, penulisan kreatif, serta kajian budaya dan bahasa Indonesia sebagai mahasiswa aktif di UNIMED.
+                    </p>
+                </div>
+
+                <!-- Kartu SMA (Tamatan) -->
+                <div class="relative bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-700 flex items-center justify-center">
+                            <i data-lucide="school" class="w-6 h-6"></i>
+                        </div>
+                        <span class="px-3.5 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">
+                            Alumni / Tamatan
+                        </span>
+                    </div>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-900">SMA Negeri 13 Medan</h3>
+                    <p class="text-slate-500 font-medium text-sm mt-1">Pendidikan Menengah Atas</p>
+                    <p class="text-slate-600 text-sm leading-relaxed mt-4">
+                        Menyelesaikan pendidikan tingkat sekolah menengah atas di SMA Negeri 13 Medan dengan berbagai pengalaman organisasi dan pengembangan bakat seni maupun olahraga.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Hobi & Kuliner Favorit -->
+    <section id="minat-favorit" class="py-16 sm:py-24 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-teal-400 font-semibold text-sm uppercase tracking-wider">Gaya Hidup &amp; Kesukaan</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Hobi &amp; Kuliner Favorit</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">Hal-hal sederhana yang membuat hari-hari saya selalu bersemangat dan penuh inspirasi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Kartu 1: Hobi -->
+                <div class="bg-slate-800/80 rounded-3xl p-7 border border-slate-700/80 hover:border-teal-500/50 transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-teal-500/20 text-teal-400 flex items-center justify-center mb-6">
+                        <i data-lucide="palette" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-4">Hobi Utama</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="p-1.5 rounded-lg bg-teal-500/20 text-teal-300 mt-0.5">
+                                <i data-lucide="pen-tool" class="w-4 h-4"></i>
+                            </span>
+                            <div>
+                                <p class="font-semibold text-slate-100">Menggambar</p>
+                                <p class="text-xs text-slate-400 mt-0.5">Mengekspresikan ide dan imajinasi visual di atas kertas.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="p-1.5 rounded-lg bg-teal-500/20 text-teal-300 mt-0.5">
+                                <i data-lucide="trophy" class="w-4 h-4"></i>
+                            </span>
+                            <div>
+                                <p class="font-semibold text-slate-100">Main Badminton</p>
+                                <p class="text-xs text-slate-400 mt-0.5">Olahraga favorit untuk menjaga kebugaran dan ketangkasan.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Kartu 2: Makanan Kesukaan -->
+                <div class="bg-slate-800/80 rounded-3xl p-7 border border-slate-700/80 hover:border-amber-500/50 transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center mb-6">
+                        <i data-lucide="utensils" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-4">Makanan Kesukaan</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3 p-3 rounded-2xl bg-slate-900/60 border border-slate-700/60">
+                            <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                            <span class="font-medium text-slate-200">Nasi Goreng</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 rounded-2xl bg-slate-900/60 border border-slate-700/60">
+                            <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                            <span class="font-medium text-slate-200">Mie Goreng</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 rounded-2xl bg-slate-900/60 border border-slate-700/60">
+                            <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                            <span class="font-medium text-slate-200">Lontong (Khas Medan)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kartu 3: Minuman Kesukaan -->
+                <div class="bg-slate-800/80 rounded-3xl p-7 border border-slate-700/80 hover:border-emerald-500/50 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-6">
+                            <i data-lucide="cup-soda" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-white mb-4">Minuman Kesukaan</h3>
+                        <div class="p-4 rounded-2xl bg-gradient-to-br from-emerald-900/60 to-teal-900/40 border border-emerald-500/30">
+                            <p class="text-lg font-bold text-emerald-300">Jus Alpukat</p>
+                            <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                                Perpaduan lembut buah alpukat segar yang manis dan menyegarkan setelah beraktivitas kuliah atau bermain badminton.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-700/60 flex items-center justify-between text-xs text-slate-400">
+                        <span>Pilihan Nomor 1</span>
+                        <span class="text-emerald-400 font-medium">100% Segar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Kontak & Footer -->
+    <footer id="kontak" class="bg-white border-t border-slate-200 py-14">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-teal-50/70 rounded-3xl p-8 sm:p-10 border border-teal-100 flex flex-col md:flex-row items-center justify-between gap-6 mb-10">
+                <div>
+                    <h3 class="font-serif text-2xl font-bold text-slate-900">Ingin Berkenalan Lebih Dekat?</h3>
+                    <p class="text-slate-600 text-sm mt-1">
+                        Alamat: <span class="font-medium text-slate-800">Jalan Karya Tani Gg. Subur, Medan</span>
+                    </p>
+                </div>
+                <button id="copy-address-btn" class="w-full md:w-auto px-6 py-3 rounded-full bg-teal-600 hover:bg-teal-700 text-white text-sm font-medium transition-all shadow-sm flex items-center justify-center gap-2">
+                    <i data-lucide="copy" class="w-4 h-4"></i>
+                    <span>Salin Alamat</span>
+                </button>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+                <p class="font-serif font-bold text-slate-900 text-lg">Alwi Andika<span class="text-teal-600">.</span></p>
+                <p>© 2026 Portofolio Pribadi Alwi Andika. Dibuat dengan penuh semangat di Medan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notifikasi Toast (Pengganti alert) -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-3 text-sm font-medium border border-slate-700">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-400"></i>
+            <span id="toast-message">Pesan notifikasi</span>
+        </div>
+    </div>
+
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // Fungsi menampilkan notifikasi toast
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            const toastMessage = document.getElementById('toast-message');
+            toastMessage.textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // Toggle Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tutup menu mobile saat tautan diklik
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Fitur Ganti Foto Profil Langsung dari Perangkat
+        const uploadInput = document.getElementById('upload-photo');
+        const profilePhoto = document.getElementById('profile-photo');
+
+        uploadInput.addEventListener('change', function(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    profilePhoto.src = e.target.result;
+                    showToast('Foto profil berhasil diperbarui!');
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // Fitur Salin Alamat
+        const copyAddressBtn = document.getElementById('copy-address-btn');
+        copyAddressBtn.addEventListener('click', () => {
+            const addressText = 'Jalan Karya Tani Gg. Subur, Medan';
+            const tempInput = document.createElement('textarea');
+            tempInput.value = addressText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Alamat berhasil disalin ke papan klip!');
+            } catch (err) {
+                showToast('Gagal menyalin alamat.');
+            }
+            document.body.removeChild(tempInput);
+        });
+    </script>
+
+</body></html>
